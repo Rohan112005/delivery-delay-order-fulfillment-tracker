@@ -1,0 +1,13 @@
+hub,delivered_orders,avg_fulfillment_hours,delayed_orders,delay_pct
+Hyderabad Hub,13,23.64,6,46.15
+Mumbai Hub,25,22.39,11,44.0
+Bhubaneswar Hub,28,21.28,9,32.14
+Patna Hub,22,18.4,7,31.82
+Delhi Hub,22,20.75,7,31.82
+Lucknow Hub,23,19.66,7,30.43
+Ahmedabad Hub,27,20.55,7,25.93
+Chennai Hub,21,18.83,5,23.81
+Bengaluru Hub,26,19.64,6,23.08
+Pune Hub,23,19.41,5,21.74
+Kolkata Hub,21,15.68,4,19.05
+Jaipur Hub,17,22.28,3,17.65

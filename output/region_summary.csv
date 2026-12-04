@@ -1,0 +1,5 @@
+region,delivered_orders,avg_fulfillment_hours,delayed_orders,on_time_orders,on_time_pct
+West,75,20.81,23,52,69.33
+South,60,20.23,17,43,71.67
+East,71,18.73,20,51,71.83
+North,62,20.76,17,45,72.58

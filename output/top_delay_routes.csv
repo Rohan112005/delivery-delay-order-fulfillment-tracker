@@ -1,0 +1,11 @@
+route,delivered_orders,delayed_orders,avg_fulfillment_hours,delay_pct
+Delhi - Zone 2,3,3,26.36,100.0
+Bhubaneswar - Zone 5,3,2,31.45,66.67
+Kolkata - Zone 2,3,2,18.97,66.67
+Patna - Zone 5,3,2,28.56,66.67
+Hyderabad - Zone 4,5,3,29.39,60.0
+Mumbai - Zone 4,9,5,25.14,55.56
+Lucknow - Zone 5,6,3,21.71,50.0
+Ahmedabad - Zone 4,4,2,29.94,50.0
+Bengaluru - Zone 2,4,2,24.26,50.0
+Lucknow - Zone 3,4,2,23.05,50.0

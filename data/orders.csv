@@ -1,0 +1,301 @@
+order_id,order_time,dispatch_time,delivery_time,status,region,hub,route,promised_hours,delay_reason
+ORD0001,2026-11-28 10:50:00,2026-11-28 15:00:56,2026-11-29 02:59:08,Delivered,North,Delhi Hub,Delhi - Zone 3,18,None
+ORD0002,2026-10-09 03:55:00,2026-10-09 06:56:36,2026-10-09 20:17:48,Delivered,East,Kolkata Hub,Kolkata - Zone 1,12,High order volume
+ORD0003,2026-11-19 20:26:00,2026-11-20 01:16:47,2026-11-20 06:18:10,Delivered,East,Kolkata Hub,Kolkata - Zone 4,36,None
+ORD0004,2026-11-08 17:12:00,2026-11-08 19:22:58,2026-11-09 13:50:39,Delivered,West,Pune Hub,Pune - Zone 2,18,Vehicle breakdown
+ORD0005,2026-11-25 04:51:00,2026-11-25 09:57:41,2026-11-26 22:50:02,Delivered,West,Mumbai Hub,Mumbai - Zone 4,36,High order volume
+ORD0006,2026-11-03 04:00:00,2026-11-03 08:21:55,2026-11-03 14:33:34,Delivered,South,Bengaluru Hub,Bengaluru - Zone 1,12,None
+ORD0007,2026-10-10 10:38:00,2026-10-10 12:54:34,2026-10-11 04:37:01,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 4,24,None
+ORD0008,2026-11-29 05:39:00,2026-11-29 06:58:01,2026-11-30 16:49:49,Delivered,North,Lucknow Hub,Lucknow - Zone 2,36,None
+ORD0009,2026-11-28 12:06:00,2026-11-28 12:45:37,2026-11-28 18:50:25,Delivered,South,Bengaluru Hub,Bengaluru - Zone 3,12,None
+ORD0010,2026-10-20 10:53:00,2026-10-20 14:35:51,2026-10-21 20:15:25,Delivered,West,Mumbai Hub,Mumbai - Zone 4,30,Weather
+ORD0011,2026-11-19 07:24:00,2026-11-19 09:53:49,2026-11-21 07:21:29,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 5,30,High order volume
+ORD0012,2026-10-09 12:35:00,2026-10-09 15:11:38,2026-10-10 14:04:15,Delivered,North,Delhi Hub,Delhi - Zone 2,18,Address issue
+ORD0013,2026-11-18 09:52:00,2026-11-18 13:03:05,2026-11-19 09:45:46,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 1,12,Traffic
+ORD0014,2026-11-09 19:45:00,2026-11-10 00:03:35,2026-11-10 02:43:06,Delivered,South,Chennai Hub,Chennai - Zone 1,24,None
+ORD0015,2026-11-27 03:59:00,2026-11-27 06:21:10,2026-11-29 09:11:34,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 5,36,Address issue
+ORD0016,2026-10-01 07:14:00,2026-10-01 12:07:36,2026-10-01 14:13:55,Delivered,West,Pune Hub,Pune - Zone 1,12,None
+ORD0017,2026-10-06 12:32:00,2026-10-06 17:06:48,2026-10-06 20:59:45,Delivered,South,Bengaluru Hub,Bengaluru - Zone 1,12,None
+ORD0018,2026-10-12 16:43:00,2026-10-12 19:51:18,2026-10-14 03:07:47,Delivered,South,Bengaluru Hub,Bengaluru - Zone 4,36,None
+ORD0019,2026-11-19 08:06:00,2026-11-19 11:50:57,2026-11-20 01:46:50,Delivered,South,Bengaluru Hub,Bengaluru - Zone 3,30,None
+ORD0020,2026-10-12 06:20:00,,,Cancelled,South,Hyderabad Hub,Hyderabad - Zone 1,24,Cancelled
+ORD0021,2026-11-20 16:03:00,2026-11-20 19:42:19,,In Transit,South,Bengaluru Hub,Bengaluru - Zone 2,12,Pending
+ORD0022,2026-10-22 02:07:00,2026-10-22 04:00:32,2026-10-22 10:37:18,Delivered,North,Delhi Hub,Delhi - Zone 3,12,None
+ORD0023,2026-11-22 05:27:00,2026-11-22 06:26:04,2026-11-22 20:49:39,Delivered,East,Kolkata Hub,Kolkata - Zone 4,30,None
+ORD0024,2026-11-12 18:13:00,2026-11-12 20:24:47,2026-11-13 00:49:58,Delivered,North,Lucknow Hub,Lucknow - Zone 1,12,None
+ORD0025,2026-10-18 13:31:00,2026-10-18 15:15:56,2026-10-19 00:03:20,Delivered,East,Kolkata Hub,Kolkata - Zone 4,18,None
+ORD0026,2026-11-20 08:12:00,2026-11-20 13:19:54,2026-11-20 14:16:51,Delivered,North,Delhi Hub,Delhi - Zone 5,12,None
+ORD0027,2026-11-14 10:53:00,2026-11-14 11:23:38,2026-11-14 21:54:20,Delivered,East,Kolkata Hub,Kolkata - Zone 4,12,None
+ORD0028,2026-11-11 15:58:00,2026-11-11 17:57:00,2026-11-12 11:09:23,Delivered,West,Pune Hub,Pune - Zone 5,30,None
+ORD0029,2026-11-19 14:26:00,,,Cancelled,North,Lucknow Hub,Lucknow - Zone 3,12,Cancelled
+ORD0030,2026-11-13 15:33:00,2026-11-13 16:23:33,2026-11-14 19:12:03,Delivered,South,Hyderabad Hub,Hyderabad - Zone 5,12,Hub backlog
+ORD0031,2026-11-22 02:28:00,2026-11-22 05:03:46,2026-11-22 10:51:53,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,12,None
+ORD0032,2026-10-24 23:39:00,2026-10-25 00:48:15,2026-10-25 10:21:55,Delivered,South,Bengaluru Hub,Bengaluru - Zone 3,18,None
+ORD0033,2026-10-07 20:28:00,2026-10-07 21:19:58,2026-10-09 13:58:30,Delivered,North,Jaipur Hub,Jaipur - Zone 5,36,Address issue
+ORD0034,2026-10-07 12:16:00,2026-10-07 15:28:57,2026-10-08 05:33:53,Delivered,South,Chennai Hub,Chennai - Zone 3,18,None
+ORD0035,2026-11-29 18:37:00,2026-11-29 19:38:04,2026-11-30 04:30:33,Delivered,North,Lucknow Hub,Lucknow - Zone 5,24,None
+ORD0036,2026-10-10 23:49:00,2026-10-11 02:01:51,2026-10-12 06:49:49,Delivered,South,Chennai Hub,Chennai - Zone 3,36,None
+ORD0037,2026-11-16 06:04:00,2026-11-16 10:42:48,2026-11-17 00:44:13,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,12,Traffic
+ORD0038,2026-10-25 02:15:00,2026-10-25 05:33:16,2026-10-27 07:18:57,Delivered,South,Bengaluru Hub,Bengaluru - Zone 4,36,Weather
+ORD0039,2026-10-14 19:36:00,2026-10-14 20:44:14,2026-10-16 04:01:08,Delivered,North,Jaipur Hub,Jaipur - Zone 5,36,None
+ORD0040,2026-10-04 21:09:00,2026-10-05 00:26:57,2026-10-05 08:28:47,Delivered,West,Mumbai Hub,Mumbai - Zone 2,12,None
+ORD0041,2026-10-15 07:37:00,,,Cancelled,South,Hyderabad Hub,Hyderabad - Zone 2,30,Cancelled
+ORD0042,2026-10-31 11:40:00,2026-10-31 15:40:23,2026-10-31 17:22:59,Delivered,East,Patna Hub,Patna - Zone 2,24,None
+ORD0043,2026-11-13 02:14:00,2026-11-13 06:42:36,2026-11-14 03:38:08,Delivered,South,Hyderabad Hub,Hyderabad - Zone 4,24,Traffic
+ORD0044,2026-10-31 03:05:00,2026-10-31 05:34:54,2026-10-31 18:00:11,Delivered,West,Mumbai Hub,Mumbai - Zone 3,24,None
+ORD0045,2026-10-03 18:17:00,2026-10-03 20:06:38,2026-10-05 14:40:15,Delivered,North,Jaipur Hub,Jaipur - Zone 2,36,Weather
+ORD0046,2026-10-29 19:14:00,2026-10-29 22:36:58,2026-10-30 20:16:57,Delivered,East,Patna Hub,Patna - Zone 5,12,Traffic
+ORD0047,2026-11-19 06:15:00,2026-11-19 11:21:13,2026-11-19 15:33:43,Delivered,South,Chennai Hub,Chennai - Zone 4,12,None
+ORD0048,2026-10-12 14:14:00,2026-10-12 18:13:09,2026-10-12 23:56:00,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 3,30,None
+ORD0049,2026-11-04 18:15:00,2026-11-04 22:55:07,2026-11-05 03:08:18,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,24,None
+ORD0050,2026-11-23 00:59:00,2026-11-23 04:02:21,2026-11-24 05:29:57,Delivered,West,Pune Hub,Pune - Zone 4,30,None
+ORD0051,2026-10-16 16:41:00,2026-10-16 21:16:31,2026-10-17 18:12:12,Delivered,North,Jaipur Hub,Jaipur - Zone 5,36,None
+ORD0052,2026-10-21 16:44:00,2026-10-21 19:36:32,2026-10-21 22:12:24,Delivered,South,Hyderabad Hub,Hyderabad - Zone 1,12,None
+ORD0053,2026-11-07 23:21:00,2026-11-08 00:35:16,2026-11-09 02:13:12,Delivered,South,Bengaluru Hub,Bengaluru - Zone 4,30,None
+ORD0054,2026-10-10 22:50:00,2026-10-11 02:07:13,2026-10-11 07:32:05,Delivered,East,Kolkata Hub,Kolkata - Zone 2,36,None
+ORD0055,2026-10-13 09:17:00,2026-10-13 14:32:00,2026-10-14 08:58:09,Delivered,East,Patna Hub,Patna - Zone 5,36,None
+ORD0056,2026-11-16 04:42:00,2026-11-16 07:34:24,2026-11-17 03:54:11,Delivered,East,Patna Hub,Patna - Zone 4,18,High order volume
+ORD0057,2026-11-17 16:47:00,2026-11-17 20:51:03,2026-11-18 23:29:33,Delivered,East,Patna Hub,Patna - Zone 2,24,Vehicle breakdown
+ORD0058,2026-10-08 14:01:00,2026-10-08 18:02:55,2026-10-10 03:56:45,Delivered,South,Hyderabad Hub,Hyderabad - Zone 2,30,High order volume
+ORD0059,2026-11-08 02:16:00,2026-11-08 05:41:13,2026-11-09 04:15:23,Delivered,North,Delhi Hub,Delhi - Zone 4,30,None
+ORD0060,2026-11-22 15:36:00,2026-11-22 18:02:59,2026-11-23 12:03:39,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,24,None
+ORD0061,2026-11-19 05:45:00,2026-11-19 06:23:42,2026-11-19 23:18:50,Delivered,South,Chennai Hub,Chennai - Zone 2,24,None
+ORD0062,2026-11-07 01:14:00,2026-11-07 06:16:04,2026-11-08 02:27:17,Delivered,South,Chennai Hub,Chennai - Zone 2,36,None
+ORD0063,2026-10-08 21:23:00,,,Cancelled,East,Kolkata Hub,Kolkata - Zone 4,18,Cancelled
+ORD0064,2026-11-04 18:09:00,2026-11-04 23:02:53,2026-11-06 11:19:13,Delivered,West,Mumbai Hub,Mumbai - Zone 4,24,Hub backlog
+ORD0065,2026-10-08 16:55:00,2026-10-08 19:09:59,2026-10-09 02:59:40,Delivered,East,Kolkata Hub,Kolkata - Zone 5,12,None
+ORD0066,2026-11-29 13:46:00,2026-11-29 17:22:24,2026-11-30 16:49:01,Delivered,North,Delhi Hub,Delhi - Zone 2,18,Traffic
+ORD0067,2026-10-21 02:09:00,2026-10-21 05:41:10,2026-10-21 09:16:07,Delivered,East,Patna Hub,Patna - Zone 3,24,None
+ORD0068,2026-10-16 03:45:00,2026-10-16 07:07:44,2026-10-16 11:11:22,Delivered,West,Mumbai Hub,Mumbai - Zone 5,12,None
+ORD0069,2026-10-19 07:15:00,2026-10-19 09:15:28,2026-10-19 17:29:09,Delivered,North,Lucknow Hub,Lucknow - Zone 2,12,None
+ORD0070,2026-11-21 18:17:00,2026-11-21 19:07:41,2026-11-21 23:35:35,Delivered,North,Jaipur Hub,Jaipur - Zone 5,30,None
+ORD0071,2026-11-08 11:37:00,2026-11-08 16:15:36,2026-11-09 00:40:23,Delivered,East,Kolkata Hub,Kolkata - Zone 4,24,None
+ORD0072,2026-11-17 17:46:00,2026-11-17 22:23:43,2026-11-18 06:39:47,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 5,30,None
+ORD0073,2026-10-23 14:17:00,2026-10-23 17:37:57,2026-10-23 23:29:17,Delivered,North,Jaipur Hub,Jaipur - Zone 4,18,None
+ORD0074,2026-11-15 05:49:00,2026-11-15 07:36:30,2026-11-16 10:57:04,Delivered,West,Mumbai Hub,Mumbai - Zone 4,18,Vehicle breakdown
+ORD0075,2026-11-20 20:08:00,2026-11-20 22:39:55,2026-11-21 02:41:43,Delivered,North,Lucknow Hub,Lucknow - Zone 2,12,None
+ORD0076,2026-11-13 14:02:00,2026-11-13 16:33:19,2026-11-14 14:19:14,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,12,Hub backlog
+ORD0077,2026-11-20 15:04:00,2026-11-20 17:50:07,2026-11-21 00:19:53,Delivered,West,Pune Hub,Pune - Zone 5,24,None
+ORD0078,2026-10-18 18:42:00,2026-10-18 22:53:34,2026-10-19 23:43:22,Delivered,West,Mumbai Hub,Mumbai - Zone 5,18,Weather
+ORD0079,2026-11-24 13:42:00,2026-11-24 15:05:49,2026-11-25 23:46:49,Delivered,West,Mumbai Hub,Mumbai - Zone 2,24,Hub backlog
+ORD0080,2026-10-06 05:06:00,2026-10-06 05:39:40,,In Transit,West,Ahmedabad Hub,Ahmedabad - Zone 2,30,Pending
+ORD0081,2026-10-27 03:08:00,2026-10-27 03:53:24,2026-10-27 16:58:16,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 4,24,None
+ORD0082,2026-10-07 04:44:00,2026-10-07 05:30:04,2026-10-09 03:18:05,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,36,Hub backlog
+ORD0083,2026-10-23 20:10:00,2026-10-23 23:45:31,2026-10-24 12:46:05,Delivered,North,Lucknow Hub,Lucknow - Zone 4,36,None
+ORD0084,2026-11-10 13:08:00,2026-11-10 13:56:04,2026-11-10 19:58:08,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 4,24,None
+ORD0085,2026-10-20 03:55:00,2026-10-20 07:10:35,2026-10-21 05:51:41,Delivered,South,Chennai Hub,Chennai - Zone 1,18,Weather
+ORD0086,2026-11-13 00:32:00,2026-11-13 04:32:53,2026-11-13 18:14:59,Delivered,West,Mumbai Hub,Mumbai - Zone 2,24,None
+ORD0087,2026-10-25 07:55:00,2026-10-25 09:09:41,2026-10-26 23:20:04,Delivered,South,Chennai Hub,Chennai - Zone 1,36,Traffic
+ORD0088,2026-10-29 05:59:00,2026-10-29 09:58:55,2026-10-29 23:14:41,Delivered,West,Pune Hub,Pune - Zone 1,30,None
+ORD0089,2026-11-15 04:42:00,2026-11-15 08:52:21,2026-11-15 09:52:05,Delivered,East,Kolkata Hub,Kolkata - Zone 5,12,None
+ORD0090,2026-10-22 02:05:00,,,Cancelled,North,Lucknow Hub,Lucknow - Zone 3,36,Cancelled
+ORD0091,2026-10-17 04:42:00,2026-10-17 08:07:35,2026-10-17 18:47:48,Delivered,East,Patna Hub,Patna - Zone 4,24,None
+ORD0092,2026-10-09 13:19:00,2026-10-09 14:20:22,2026-10-10 21:18:52,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 4,24,High order volume
+ORD0093,2026-11-06 16:48:00,2026-11-06 17:52:46,2026-11-07 13:48:03,Delivered,North,Jaipur Hub,Jaipur - Zone 1,24,None
+ORD0094,2026-10-01 08:30:00,2026-10-01 12:06:47,2026-10-01 19:01:31,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,18,None
+ORD0095,2026-10-05 22:44:00,2026-10-06 01:25:26,2026-10-06 05:15:04,Delivered,South,Chennai Hub,Chennai - Zone 5,18,None
+ORD0096,2026-11-27 14:18:00,2026-11-27 17:33:40,2026-11-29 08:10:06,Delivered,South,Bengaluru Hub,Bengaluru - Zone 2,24,Address issue
+ORD0097,2026-11-12 06:02:00,2026-11-12 07:59:33,2026-11-12 21:12:46,Delivered,North,Lucknow Hub,Lucknow - Zone 2,30,None
+ORD0098,2026-11-14 04:02:00,2026-11-14 05:29:10,2026-11-15 07:47:42,Delivered,East,Kolkata Hub,Kolkata - Zone 4,36,None
+ORD0099,2026-10-13 16:12:00,2026-10-13 19:14:19,2026-10-14 02:25:57,Delivered,North,Jaipur Hub,Jaipur - Zone 4,24,None
+ORD0100,2026-10-28 10:12:00,2026-10-28 12:21:43,2026-10-29 02:42:17,Delivered,East,Kolkata Hub,Kolkata - Zone 4,36,None
+ORD0101,2026-10-30 12:56:00,2026-10-30 17:42:48,2026-10-31 03:38:15,Delivered,South,Bengaluru Hub,Bengaluru - Zone 2,36,None
+ORD0102,2026-11-13 07:13:00,2026-11-13 08:20:52,2026-11-13 20:21:01,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 2,30,None
+ORD0103,2026-10-10 09:14:00,,,Cancelled,East,Kolkata Hub,Kolkata - Zone 5,30,Cancelled
+ORD0104,2026-10-14 08:54:00,2026-10-14 14:14:45,2026-10-14 18:24:09,Delivered,East,Patna Hub,Patna - Zone 2,12,None
+ORD0105,2026-11-29 09:35:00,2026-11-29 13:13:02,2026-11-30 02:32:16,Delivered,North,Jaipur Hub,Jaipur - Zone 5,30,None
+ORD0106,2026-11-19 11:52:00,2026-11-19 16:58:16,2026-11-20 02:12:04,Delivered,North,Lucknow Hub,Lucknow - Zone 1,18,None
+ORD0107,2026-11-09 18:01:00,2026-11-09 20:00:50,2026-11-11 06:31:51,Delivered,North,Lucknow Hub,Lucknow - Zone 1,30,Traffic
+ORD0108,2026-11-02 21:04:00,2026-11-03 00:23:46,2026-11-03 04:11:29,Delivered,West,Pune Hub,Pune - Zone 2,18,None
+ORD0109,2026-10-08 10:30:00,2026-10-08 11:42:56,2026-10-08 21:43:20,Delivered,East,Patna Hub,Patna - Zone 2,30,None
+ORD0110,2026-10-24 11:46:00,2026-10-24 14:28:31,2026-10-25 10:41:15,Delivered,North,Jaipur Hub,Jaipur - Zone 3,36,None
+ORD0111,2026-11-28 09:46:00,2026-11-28 11:15:45,2026-11-29 02:36:18,Delivered,East,Patna Hub,Patna - Zone 3,30,None
+ORD0112,2026-10-22 20:11:00,2026-10-23 00:10:47,2026-10-24 23:17:38,Delivered,East,Patna Hub,Patna - Zone 3,36,Hub backlog
+ORD0113,2026-10-01 23:41:00,2026-10-02 01:20:02,2026-10-02 08:44:05,Delivered,North,Lucknow Hub,Lucknow - Zone 4,24,None
+ORD0114,2026-10-18 13:20:00,2026-10-18 17:03:54,2026-10-18 21:11:55,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 2,12,None
+ORD0115,2026-11-23 00:05:00,2026-11-23 02:13:00,2026-11-23 06:23:18,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 2,12,None
+ORD0116,2026-11-19 08:21:00,2026-11-19 10:08:05,2026-11-19 22:15:51,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 5,24,None
+ORD0117,2026-10-28 02:44:00,2026-10-28 08:03:57,2026-10-28 12:26:26,Delivered,West,Mumbai Hub,Mumbai - Zone 4,12,None
+ORD0118,2026-11-06 10:09:00,2026-11-06 11:16:04,2026-11-06 20:01:06,Delivered,West,Mumbai Hub,Mumbai - Zone 4,12,None
+ORD0119,2026-10-25 02:42:00,2026-10-25 05:33:26,2026-10-25 13:49:50,Delivered,East,Patna Hub,Patna - Zone 3,12,None
+ORD0120,2026-10-31 02:32:00,2026-10-31 04:32:39,2026-10-31 10:57:28,Delivered,South,Bengaluru Hub,Bengaluru - Zone 1,30,None
+ORD0121,2026-10-04 15:17:00,2026-10-04 18:28:15,2026-10-04 22:41:41,Delivered,West,Pune Hub,Pune - Zone 1,12,None
+ORD0122,2026-11-19 10:04:00,2026-11-19 14:44:06,2026-11-20 14:04:24,Delivered,East,Patna Hub,Patna - Zone 2,30,None
+ORD0123,2026-10-26 17:06:00,2026-10-26 22:21:09,2026-10-26 23:20:30,Delivered,North,Lucknow Hub,Lucknow - Zone 3,18,None
+ORD0124,2026-11-03 16:27:00,2026-11-03 17:33:38,2026-11-04 05:51:44,Delivered,West,Mumbai Hub,Mumbai - Zone 4,24,None
+ORD0125,2026-10-20 13:21:00,2026-10-20 17:47:05,2026-10-21 22:27:24,Delivered,North,Delhi Hub,Delhi - Zone 3,18,High order volume
+ORD0126,2026-11-23 14:58:00,2026-11-23 18:26:47,2026-11-25 02:41:42,Delivered,South,Hyderabad Hub,Hyderabad - Zone 3,18,Address issue
+ORD0127,2026-11-19 10:07:00,2026-11-19 12:24:28,2026-11-19 18:56:39,Delivered,West,Mumbai Hub,Mumbai - Zone 1,12,None
+ORD0128,2026-10-02 16:28:00,2026-10-02 19:35:49,2026-10-03 03:25:11,Delivered,South,Chennai Hub,Chennai - Zone 1,18,None
+ORD0129,2026-11-03 04:53:00,2026-11-03 05:36:00,2026-11-03 20:43:14,Delivered,North,Jaipur Hub,Jaipur - Zone 5,18,None
+ORD0130,2026-11-17 17:07:00,2026-11-17 21:51:11,2026-11-17 22:49:06,Delivered,West,Pune Hub,Pune - Zone 1,12,None
+ORD0131,2026-11-10 14:58:00,2026-11-10 16:05:51,2026-11-11 13:49:13,Delivered,North,Delhi Hub,Delhi - Zone 3,36,None
+ORD0132,2026-10-30 20:22:00,2026-10-30 23:53:37,2026-11-01 09:17:48,Delivered,East,Patna Hub,Patna - Zone 5,24,Vehicle breakdown
+ORD0133,2026-11-29 11:56:00,2026-11-29 16:34:13,2026-11-30 02:03:12,Delivered,South,Chennai Hub,Chennai - Zone 4,18,None
+ORD0134,2026-10-29 16:46:00,2026-10-29 20:42:02,2026-10-29 23:27:15,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 3,24,None
+ORD0135,2026-10-09 00:28:00,2026-10-09 03:44:54,2026-10-09 15:51:21,Delivered,North,Jaipur Hub,Jaipur - Zone 1,24,None
+ORD0136,2026-10-31 06:07:00,2026-10-31 10:13:19,2026-11-01 01:49:36,Delivered,North,Jaipur Hub,Jaipur - Zone 3,30,None
+ORD0137,2026-11-02 06:10:00,2026-11-02 09:04:39,2026-11-02 15:32:35,Delivered,North,Lucknow Hub,Lucknow - Zone 5,18,None
+ORD0138,2026-11-20 21:10:00,2026-11-20 23:48:44,2026-11-22 01:34:24,Delivered,West,Mumbai Hub,Mumbai - Zone 3,36,None
+ORD0139,2026-11-26 20:10:00,2026-11-27 00:10:48,2026-11-27 03:22:31,Delivered,North,Lucknow Hub,Lucknow - Zone 3,12,None
+ORD0140,2026-10-01 19:20:00,2026-10-01 23:32:17,,In Transit,South,Hyderabad Hub,Hyderabad - Zone 5,30,Pending
+ORD0141,2026-10-04 00:58:00,2026-10-04 03:44:05,2026-10-05 01:15:52,Delivered,North,Lucknow Hub,Lucknow - Zone 5,18,Hub backlog
+ORD0142,2026-11-21 21:55:00,2026-11-21 22:39:55,2026-11-23 00:26:58,Delivered,North,Delhi Hub,Delhi - Zone 2,18,Hub backlog
+ORD0143,2026-11-25 12:10:00,2026-11-25 13:14:08,2026-11-25 20:42:26,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 3,18,None
+ORD0144,2026-11-24 05:43:00,2026-11-24 11:08:20,2026-11-24 22:11:30,Delivered,East,Patna Hub,Patna - Zone 3,12,Address issue
+ORD0145,2026-10-13 17:47:00,,,Cancelled,West,Pune Hub,Pune - Zone 3,12,Cancelled
+ORD0146,2026-11-09 10:46:00,2026-11-09 13:46:04,2026-11-10 16:21:20,Delivered,South,Hyderabad Hub,Hyderabad - Zone 4,36,None
+ORD0147,2026-10-07 19:27:00,,,Cancelled,East,Patna Hub,Patna - Zone 1,30,Cancelled
+ORD0148,2026-10-08 08:05:00,2026-10-08 11:47:02,2026-10-10 03:58:07,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 4,36,Address issue
+ORD0149,2026-10-16 21:27:00,2026-10-16 22:28:45,2026-10-17 05:03:10,Delivered,East,Patna Hub,Patna - Zone 3,12,None
+ORD0150,2026-10-08 09:48:00,2026-10-08 11:08:26,2026-10-08 16:13:31,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 3,18,None
+ORD0151,2026-11-16 16:00:00,2026-11-16 17:13:55,2026-11-17 21:14:26,Delivered,South,Chennai Hub,Chennai - Zone 3,18,Weather
+ORD0152,2026-11-29 21:58:00,2026-11-30 02:15:57,2026-12-01 01:36:30,Delivered,North,Delhi Hub,Delhi - Zone 4,30,None
+ORD0153,2026-11-21 15:09:00,2026-11-21 17:59:40,2026-11-22 06:06:14,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 3,18,None
+ORD0154,2026-11-24 01:58:00,2026-11-24 04:43:34,2026-11-25 05:06:19,Delivered,North,Jaipur Hub,Jaipur - Zone 5,12,Traffic
+ORD0155,2026-10-09 11:15:00,2026-10-09 15:26:40,2026-10-11 15:42:13,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 5,36,High order volume
+ORD0156,2026-10-18 09:12:00,2026-10-18 10:00:33,2026-10-20 13:29:06,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 4,36,Hub backlog
+ORD0157,2026-10-08 22:13:00,2026-10-09 01:20:13,2026-10-09 12:07:55,Delivered,South,Hyderabad Hub,Hyderabad - Zone 2,30,None
+ORD0158,2026-10-26 23:59:00,,,Cancelled,East,Bhubaneswar Hub,Bhubaneswar - Zone 3,36,Cancelled
+ORD0159,2026-11-27 16:11:00,2026-11-27 18:36:58,2026-11-28 19:39:35,Delivered,West,Mumbai Hub,Mumbai - Zone 3,12,Address issue
+ORD0160,2026-11-25 02:37:00,2026-11-25 07:42:01,2026-11-26 03:37:34,Delivered,South,Chennai Hub,Chennai - Zone 1,36,None
+ORD0161,2026-11-05 22:14:00,2026-11-06 01:57:02,2026-11-06 05:35:51,Delivered,South,Bengaluru Hub,Bengaluru - Zone 1,24,None
+ORD0162,2026-11-18 03:55:00,2026-11-18 06:13:46,2026-11-19 20:33:28,Delivered,North,Lucknow Hub,Lucknow - Zone 4,36,Address issue
+ORD0163,2026-11-14 12:16:00,2026-11-14 16:59:19,,In Transit,South,Hyderabad Hub,Hyderabad - Zone 2,18,Pending
+ORD0164,2026-10-10 10:56:00,2026-10-10 13:19:00,2026-10-12 14:03:58,Delivered,North,Lucknow Hub,Lucknow - Zone 3,36,Weather
+ORD0165,2026-10-16 07:37:00,2026-10-16 09:18:15,2026-10-16 17:53:16,Delivered,East,Kolkata Hub,Kolkata - Zone 4,24,None
+ORD0166,2026-11-11 02:41:00,2026-11-11 07:06:18,2026-11-11 11:16:21,Delivered,South,Bengaluru Hub,Bengaluru - Zone 2,24,None
+ORD0167,2026-11-22 04:06:00,2026-11-22 06:41:35,2026-11-23 14:29:41,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 3,30,High order volume
+ORD0168,2026-10-24 00:08:00,2026-10-24 01:08:46,2026-10-24 20:52:47,Delivered,North,Lucknow Hub,Lucknow - Zone 4,24,None
+ORD0169,2026-10-27 04:43:00,2026-10-27 05:57:12,2026-10-28 08:54:13,Delivered,North,Delhi Hub,Delhi - Zone 3,30,None
+ORD0170,2026-10-21 11:02:00,,,Cancelled,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,30,Cancelled
+ORD0171,2026-11-15 22:39:00,2026-11-15 23:17:27,2026-11-16 09:06:16,Delivered,West,Mumbai Hub,Mumbai - Zone 4,12,None
+ORD0172,2026-11-29 09:51:00,2026-11-29 14:29:55,2026-11-29 15:45:07,Delivered,West,Mumbai Hub,Mumbai - Zone 2,12,None
+ORD0173,2026-11-12 22:47:00,,,Cancelled,East,Patna Hub,Patna - Zone 1,12,Cancelled
+ORD0174,2026-10-20 21:06:00,2026-10-21 01:28:51,2026-10-22 12:10:17,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,36,Traffic
+ORD0175,2026-11-28 09:48:00,2026-11-28 10:22:55,2026-11-28 20:43:38,Delivered,East,Kolkata Hub,Kolkata - Zone 1,30,None
+ORD0176,2026-10-14 07:38:00,2026-10-14 10:59:11,2026-10-16 07:59:34,Delivered,West,Pune Hub,Pune - Zone 1,36,High order volume
+ORD0177,2026-11-03 01:45:00,2026-11-03 04:47:17,2026-11-05 05:35:47,Delivered,North,Lucknow Hub,Lucknow - Zone 5,36,Traffic
+ORD0178,2026-11-05 11:09:00,2026-11-05 13:22:26,2026-11-06 03:46:21,Delivered,West,Pune Hub,Pune - Zone 1,24,None
+ORD0179,2026-11-23 05:11:00,2026-11-23 09:45:03,2026-11-24 19:25:43,Delivered,West,Mumbai Hub,Mumbai - Zone 1,24,Hub backlog
+ORD0180,2026-11-13 19:22:00,,,Cancelled,South,Hyderabad Hub,Hyderabad - Zone 1,30,Cancelled
+ORD0181,2026-10-19 14:22:00,2026-10-19 17:26:36,2026-10-20 05:24:45,Delivered,North,Delhi Hub,Delhi - Zone 1,24,None
+ORD0182,2026-10-24 07:22:00,2026-10-24 11:46:15,2026-10-24 18:30:26,Delivered,North,Lucknow Hub,Lucknow - Zone 2,24,None
+ORD0183,2026-10-12 13:55:00,2026-10-12 16:20:59,2026-10-13 07:04:25,Delivered,West,Pune Hub,Pune - Zone 4,30,None
+ORD0184,2026-11-15 12:51:00,2026-11-15 13:44:40,2026-11-15 23:11:42,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 3,12,None
+ORD0185,2026-11-19 21:36:00,2026-11-19 23:34:41,2026-11-20 07:15:53,Delivered,West,Pune Hub,Pune - Zone 1,12,None
+ORD0186,2026-10-16 10:02:00,2026-10-16 15:05:28,2026-10-16 17:51:37,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 4,12,None
+ORD0187,2026-11-28 10:56:00,2026-11-28 15:10:58,2026-11-29 12:27:45,Delivered,North,Delhi Hub,Delhi - Zone 4,24,Vehicle breakdown
+ORD0188,2026-11-10 03:12:00,2026-11-10 05:31:53,2026-11-10 15:17:26,Delivered,North,Delhi Hub,Delhi - Zone 1,18,None
+ORD0189,2026-11-25 07:50:00,2026-11-25 12:08:55,2026-11-25 22:37:42,Delivered,South,Bengaluru Hub,Bengaluru - Zone 4,24,None
+ORD0190,2026-11-06 11:31:00,2026-11-06 12:08:46,2026-11-07 15:19:06,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 3,18,Address issue
+ORD0191,2026-10-11 23:15:00,2026-10-12 01:10:40,2026-10-12 10:23:24,Delivered,West,Pune Hub,Pune - Zone 4,18,None
+ORD0192,2026-10-12 09:54:00,2026-10-12 12:37:32,2026-10-13 16:29:34,Delivered,South,Hyderabad Hub,Hyderabad - Zone 4,18,Vehicle breakdown
+ORD0193,2026-10-30 08:09:00,2026-10-30 13:06:23,2026-10-31 10:51:36,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 1,36,None
+ORD0194,2026-11-28 07:04:00,2026-11-28 08:34:17,2026-11-29 15:30:10,Delivered,South,Chennai Hub,Chennai - Zone 5,18,Traffic
+ORD0195,2026-11-20 16:16:00,2026-11-20 17:11:51,2026-11-21 09:45:41,Delivered,West,Pune Hub,Pune - Zone 5,18,None
+ORD0196,2026-11-13 19:39:00,2026-11-13 21:44:06,2026-11-14 16:34:08,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 5,12,High order volume
+ORD0197,2026-10-12 22:21:00,2026-10-12 23:07:37,2026-10-14 13:57:04,Delivered,South,Hyderabad Hub,Hyderabad - Zone 4,36,Traffic
+ORD0198,2026-10-30 14:51:00,2026-10-30 16:36:10,2026-10-31 06:02:26,Delivered,South,Chennai Hub,Chennai - Zone 5,24,None
+ORD0199,2026-10-12 15:26:00,2026-10-12 16:46:35,2026-10-12 21:26:08,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 5,12,None
+ORD0200,2026-11-30 05:01:00,2026-11-30 10:15:33,,In Transit,West,Ahmedabad Hub,Ahmedabad - Zone 1,12,Pending
+ORD0201,2026-11-22 17:58:00,2026-11-22 21:39:41,2026-11-23 18:05:42,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 2,36,None
+ORD0202,2026-10-27 14:47:00,2026-10-27 15:38:53,2026-10-29 05:15:23,Delivered,West,Pune Hub,Pune - Zone 2,30,High order volume
+ORD0203,2026-10-19 19:41:00,2026-10-19 21:46:47,2026-10-20 07:04:21,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 2,24,None
+ORD0204,2026-11-06 13:00:00,2026-11-06 14:42:31,,In Transit,South,Chennai Hub,Chennai - Zone 5,36,Pending
+ORD0205,2026-10-12 09:39:00,2026-10-12 11:36:03,,In Transit,West,Pune Hub,Pune - Zone 2,18,Pending
+ORD0206,2026-11-05 05:11:00,2026-11-05 09:17:20,2026-11-06 08:53:31,Delivered,East,Kolkata Hub,Kolkata - Zone 2,24,Address issue
+ORD0207,2026-11-12 17:46:00,2026-11-12 20:13:58,,In Transit,East,Bhubaneswar Hub,Bhubaneswar - Zone 4,12,Pending
+ORD0208,2026-11-11 20:50:00,,,Cancelled,South,Hyderabad Hub,Hyderabad - Zone 5,24,Cancelled
+ORD0209,2026-10-26 20:37:00,2026-10-27 01:21:09,2026-10-27 17:56:31,Delivered,East,Patna Hub,Patna - Zone 4,24,None
+ORD0210,2026-11-03 13:03:00,,,Cancelled,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,30,Cancelled
+ORD0211,2026-11-21 09:18:00,2026-11-21 12:19:16,,In Transit,South,Chennai Hub,Chennai - Zone 5,24,Pending
+ORD0212,2026-11-20 07:10:00,2026-11-20 08:09:00,2026-11-20 18:34:50,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 5,12,None
+ORD0213,2026-11-21 00:36:00,2026-11-21 03:36:01,2026-11-22 15:55:46,Delivered,West,Mumbai Hub,Mumbai - Zone 2,36,Hub backlog
+ORD0214,2026-11-13 08:54:00,2026-11-13 14:03:24,2026-11-14 01:53:06,Delivered,East,Kolkata Hub,Kolkata - Zone 5,36,None
+ORD0215,2026-11-26 08:45:00,2026-11-26 11:54:42,2026-11-26 22:53:37,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 3,36,None
+ORD0216,2026-10-02 18:20:00,2026-10-02 22:49:01,2026-10-03 16:11:25,Delivered,West,Pune Hub,Pune - Zone 1,30,None
+ORD0217,2026-10-03 16:12:00,2026-10-03 16:57:24,2026-10-04 13:11:20,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 5,36,None
+ORD0218,2026-11-26 15:50:00,2026-11-26 19:50:09,2026-11-27 12:19:51,Delivered,East,Kolkata Hub,Kolkata - Zone 2,12,Hub backlog
+ORD0219,2026-11-07 20:07:00,2026-11-08 00:58:50,2026-11-08 03:00:58,Delivered,South,Chennai Hub,Chennai - Zone 5,36,None
+ORD0220,2026-10-13 19:38:00,2026-10-13 21:42:07,2026-10-15 18:08:21,Delivered,South,Bengaluru Hub,Bengaluru - Zone 3,30,Hub backlog
+ORD0221,2026-11-02 11:57:00,2026-11-02 13:50:42,2026-11-03 04:43:06,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 4,18,None
+ORD0222,2026-10-28 08:08:00,2026-10-28 10:22:38,2026-10-29 08:37:14,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 2,30,None
+ORD0223,2026-10-26 03:22:00,2026-10-26 08:46:02,2026-10-27 13:28:56,Delivered,West,Mumbai Hub,Mumbai - Zone 5,36,None
+ORD0224,2026-10-14 13:58:00,2026-10-14 16:40:42,2026-10-15 11:06:39,Delivered,West,Mumbai Hub,Mumbai - Zone 3,12,Traffic
+ORD0225,2026-11-19 06:32:00,2026-11-19 10:44:16,,In Transit,West,Ahmedabad Hub,Ahmedabad - Zone 3,18,Pending
+ORD0226,2026-10-23 00:43:00,2026-10-23 01:28:44,2026-10-23 14:41:01,Delivered,South,Hyderabad Hub,Hyderabad - Zone 5,18,None
+ORD0227,2026-10-10 09:38:00,2026-10-10 14:48:30,2026-10-10 20:36:05,Delivered,South,Hyderabad Hub,Hyderabad - Zone 5,18,None
+ORD0228,2026-10-19 09:43:00,2026-10-19 10:39:50,2026-10-19 18:11:42,Delivered,West,Pune Hub,Pune - Zone 3,12,None
+ORD0229,2026-10-04 15:28:00,2026-10-04 17:57:05,2026-10-05 02:33:16,Delivered,South,Chennai Hub,Chennai - Zone 2,12,None
+ORD0230,2026-10-27 14:21:00,2026-10-27 19:29:32,2026-10-28 09:12:27,Delivered,North,Delhi Hub,Delhi - Zone 3,36,None
+ORD0231,2026-11-28 14:58:00,2026-11-28 19:30:38,2026-11-29 13:52:44,Delivered,East,Kolkata Hub,Kolkata - Zone 5,30,None
+ORD0232,2026-11-29 06:12:00,2026-11-29 10:39:13,2026-11-29 16:07:20,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 2,12,None
+ORD0233,2026-10-17 05:22:00,2026-10-17 09:12:46,,In Transit,East,Bhubaneswar Hub,Bhubaneswar - Zone 5,24,Pending
+ORD0234,2026-10-18 01:39:00,,,Cancelled,South,Chennai Hub,Chennai - Zone 3,18,Cancelled
+ORD0235,2026-11-05 03:55:00,2026-11-05 08:01:51,2026-11-06 16:01:45,Delivered,South,Chennai Hub,Chennai - Zone 3,24,Weather
+ORD0236,2026-10-06 21:42:00,2026-10-07 00:42:45,2026-10-07 11:29:40,Delivered,North,Jaipur Hub,Jaipur - Zone 3,18,None
+ORD0237,2026-10-29 13:20:00,2026-10-29 14:55:44,2026-10-30 16:56:14,Delivered,North,Lucknow Hub,Lucknow - Zone 3,24,Weather
+ORD0238,2026-11-25 09:15:00,2026-11-25 13:45:35,2026-11-26 08:54:56,Delivered,West,Pune Hub,Pune - Zone 5,30,None
+ORD0239,2026-11-24 11:34:00,2026-11-24 12:27:25,2026-11-24 18:27:01,Delivered,North,Lucknow Hub,Lucknow - Zone 4,36,None
+ORD0240,2026-11-20 02:21:00,2026-11-20 07:07:20,2026-11-20 15:51:13,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,18,None
+ORD0241,2026-11-23 07:54:00,2026-11-23 10:40:01,2026-11-24 00:05:29,Delivered,East,Kolkata Hub,Kolkata - Zone 5,30,None
+ORD0242,2026-10-06 12:07:00,2026-10-06 16:41:56,2026-10-06 20:52:32,Delivered,East,Patna Hub,Patna - Zone 3,12,None
+ORD0243,2026-10-05 08:56:00,2026-10-05 14:06:22,2026-10-07 13:48:27,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,36,Traffic
+ORD0244,2026-11-07 11:11:00,2026-11-07 13:35:44,2026-11-08 08:57:30,Delivered,South,Hyderabad Hub,Hyderabad - Zone 4,24,None
+ORD0245,2026-11-04 10:36:00,2026-11-04 12:50:19,2026-11-05 14:44:00,Delivered,North,Lucknow Hub,Lucknow - Zone 5,18,High order volume
+ORD0246,2026-10-21 12:28:00,2026-10-21 15:41:20,2026-10-22 13:38:20,Delivered,North,Delhi Hub,Delhi - Zone 3,30,None
+ORD0247,2026-10-23 18:41:00,2026-10-23 23:33:33,2026-10-24 00:16:45,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 2,24,None
+ORD0248,2026-11-08 09:50:00,2026-11-08 10:30:04,,In Transit,North,Delhi Hub,Delhi - Zone 2,12,Pending
+ORD0249,2026-11-24 15:52:00,2026-11-24 19:03:55,2026-11-25 15:52:48,Delivered,North,Delhi Hub,Delhi - Zone 1,30,None
+ORD0250,2026-10-14 00:07:00,2026-10-14 04:28:45,2026-10-14 09:29:57,Delivered,West,Mumbai Hub,Mumbai - Zone 5,24,None
+ORD0251,2026-10-14 06:57:00,2026-10-14 12:11:33,,In Transit,South,Chennai Hub,Chennai - Zone 3,24,Pending
+ORD0252,2026-10-17 04:35:00,2026-10-17 09:47:28,2026-10-17 14:41:27,Delivered,East,Patna Hub,Patna - Zone 4,12,None
+ORD0253,2026-10-30 06:17:00,2026-10-30 10:33:19,2026-10-31 02:59:46,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 2,24,None
+ORD0254,2026-10-28 14:58:00,2026-10-28 17:32:57,2026-10-29 07:48:48,Delivered,South,Chennai Hub,Chennai - Zone 1,36,None
+ORD0255,2026-10-24 11:02:00,2026-10-24 11:59:44,2026-10-24 20:42:00,Delivered,South,Chennai Hub,Chennai - Zone 1,30,None
+ORD0256,2026-10-25 16:27:00,,,Cancelled,East,Patna Hub,Patna - Zone 5,36,Cancelled
+ORD0257,2026-10-07 20:59:00,2026-10-08 01:49:50,2026-10-08 13:56:45,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,18,None
+ORD0258,2026-10-02 15:29:00,2026-10-02 19:27:41,2026-10-03 06:12:02,Delivered,South,Hyderabad Hub,Hyderabad - Zone 1,30,None
+ORD0259,2026-10-23 00:49:00,2026-10-23 03:06:46,2026-10-24 16:32:04,Delivered,West,Pune Hub,Pune - Zone 4,30,High order volume
+ORD0260,2026-10-10 05:24:00,2026-10-10 06:07:42,2026-10-11 00:06:47,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 2,24,None
+ORD0261,2026-10-02 17:25:00,2026-10-02 19:23:33,2026-10-04 10:19:37,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 5,36,High order volume
+ORD0262,2026-10-23 14:48:00,2026-10-23 17:44:35,2026-10-24 09:28:56,Delivered,East,Patna Hub,Patna - Zone 3,24,None
+ORD0263,2026-11-12 04:41:00,2026-11-12 07:54:57,2026-11-13 14:48:09,Delivered,South,Bengaluru Hub,Bengaluru - Zone 3,18,Address issue
+ORD0264,2026-10-06 14:18:00,2026-10-06 19:00:45,2026-10-07 15:19:18,Delivered,North,Delhi Hub,Delhi - Zone 1,12,Traffic
+ORD0265,2026-11-16 06:47:00,2026-11-16 11:57:10,2026-11-17 07:53:29,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,36,None
+ORD0266,2026-10-02 16:21:00,,,Cancelled,North,Lucknow Hub,Lucknow - Zone 5,30,Cancelled
+ORD0267,2026-11-18 10:31:00,2026-11-18 14:30:21,2026-11-18 21:37:29,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 3,12,None
+ORD0268,2026-10-17 13:36:00,2026-10-17 17:11:56,2026-10-18 14:37:31,Delivered,North,Delhi Hub,Delhi - Zone 5,18,Weather
+ORD0269,2026-10-08 10:37:00,2026-10-08 14:36:10,2026-10-09 16:52:21,Delivered,West,Pune Hub,Pune - Zone 4,36,None
+ORD0270,2026-10-08 14:06:00,2026-10-08 16:58:48,2026-10-09 12:19:10,Delivered,North,Delhi Hub,Delhi - Zone 4,30,None
+ORD0271,2026-10-08 18:37:00,2026-10-08 23:59:09,2026-10-10 03:39:02,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 3,36,None
+ORD0272,2026-10-22 03:55:00,2026-10-22 09:02:14,2026-10-22 15:47:08,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,30,None
+ORD0273,2026-11-19 16:16:00,2026-11-19 19:42:06,2026-11-20 01:53:57,Delivered,North,Delhi Hub,Delhi - Zone 3,12,None
+ORD0274,2026-11-06 12:05:00,2026-11-06 16:45:23,2026-11-07 20:25:38,Delivered,North,Jaipur Hub,Jaipur - Zone 2,36,None
+ORD0275,2026-10-31 10:40:00,2026-10-31 16:02:17,2026-11-01 07:05:49,Delivered,East,Patna Hub,Patna - Zone 2,12,Vehicle breakdown
+ORD0276,2026-11-01 06:02:00,2026-11-01 08:47:09,2026-11-02 16:26:05,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,24,Hub backlog
+ORD0277,2026-10-18 03:45:00,2026-10-18 07:48:55,2026-10-19 07:22:18,Delivered,East,Kolkata Hub,Kolkata - Zone 5,24,Weather
+ORD0278,2026-11-27 22:46:00,2026-11-27 23:43:27,2026-11-28 11:59:39,Delivered,South,Bengaluru Hub,Bengaluru - Zone 4,24,None
+ORD0279,2026-10-25 19:18:00,2026-10-25 22:35:05,2026-10-26 01:35:28,Delivered,North,Delhi Hub,Delhi - Zone 1,18,None
+ORD0280,2026-10-09 09:46:00,2026-10-09 11:53:19,2026-10-09 23:40:04,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 1,36,None
+ORD0281,2026-11-05 13:09:00,2026-11-05 14:29:52,2026-11-05 19:53:07,Delivered,North,Lucknow Hub,Lucknow - Zone 5,18,None
+ORD0282,2026-10-28 15:49:00,2026-10-28 17:41:47,2026-10-29 01:54:14,Delivered,West,Pune Hub,Pune - Zone 2,12,None
+ORD0283,2026-11-03 02:53:00,2026-11-03 05:40:21,2026-11-04 15:59:54,Delivered,West,Mumbai Hub,Mumbai - Zone 4,36,Hub backlog
+ORD0284,2026-11-26 16:49:00,2026-11-26 21:26:03,2026-11-27 08:48:46,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 4,24,None
+ORD0285,2026-10-28 14:18:00,2026-10-28 19:37:22,2026-10-29 02:26:25,Delivered,West,Ahmedabad Hub,Ahmedabad - Zone 2,30,None
+ORD0286,2026-11-27 20:35:00,2026-11-28 01:09:56,2026-11-28 03:41:24,Delivered,East,Patna Hub,Patna - Zone 2,24,None
+ORD0287,2026-11-21 13:45:00,2026-11-21 17:00:01,2026-11-22 00:31:13,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,18,None
+ORD0288,2026-10-20 07:59:00,2026-10-20 09:10:45,2026-10-20 19:10:26,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,30,None
+ORD0289,2026-10-15 06:43:00,2026-10-15 09:36:46,2026-10-16 00:07:43,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,30,None
+ORD0290,2026-11-08 07:47:00,2026-11-08 08:42:29,2026-11-09 08:50:24,Delivered,North,Jaipur Hub,Jaipur - Zone 5,36,None
+ORD0291,2026-11-02 13:31:00,2026-11-02 17:14:30,2026-11-03 00:48:03,Delivered,South,Bengaluru Hub,Bengaluru - Zone 5,12,None
+ORD0292,2026-10-31 10:23:00,2026-10-31 13:26:12,2026-10-31 19:09:24,Delivered,East,Kolkata Hub,Kolkata - Zone 1,12,None
+ORD0293,2026-11-22 14:37:00,2026-11-22 18:30:51,2026-11-22 23:18:35,Delivered,South,Chennai Hub,Chennai - Zone 3,30,None
+ORD0294,2026-10-03 11:39:00,2026-10-03 12:34:45,2026-10-04 10:32:19,Delivered,East,Kolkata Hub,Kolkata - Zone 3,30,None
+ORD0295,2026-11-01 22:56:00,2026-11-02 01:10:29,2026-11-03 06:12:26,Delivered,West,Pune Hub,Pune - Zone 4,18,Hub backlog
+ORD0296,2026-10-07 08:44:00,2026-10-07 12:28:23,2026-10-07 14:48:05,Delivered,West,Mumbai Hub,Mumbai - Zone 1,12,None
+ORD0297,2026-10-23 10:50:00,2026-10-23 16:07:32,2026-10-24 18:43:08,Delivered,South,Bengaluru Hub,Bengaluru - Zone 2,24,Traffic
+ORD0298,2026-11-28 13:08:00,2026-11-28 15:52:52,2026-11-28 18:16:08,Delivered,East,Bhubaneswar Hub,Bhubaneswar - Zone 1,36,None
+ORD0299,2026-10-20 19:13:00,2026-10-21 00:04:35,,In Transit,South,Chennai Hub,Chennai - Zone 1,36,Pending
+ORD0300,2026-10-18 06:25:00,2026-10-18 10:16:12,,In Transit,West,Pune Hub,Pune - Zone 2,30,Pending

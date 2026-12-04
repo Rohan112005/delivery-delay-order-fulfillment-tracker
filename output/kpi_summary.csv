@@ -1,0 +1,2 @@
+total_orders,delivered_orders,in_transit_orders,cancelled_orders,on_time_delivery_pct,avg_fulfillment_hours,delayed_orders
+300,268,15,17,71.27,20.12,77
